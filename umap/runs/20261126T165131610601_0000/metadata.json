@@ -66,7 +66,14 @@
     {
       "date": "2026-11-28",
       "lead_day": 3,
-      "raster": "validation/umap/runs/20261126T165131610601_0000/forecast-2026-11-28.png"
+      "raster": "validation/umap/runs/20261126T165131610601_0000/forecast-2026-11-28.png",
+      "observation": "validation/umap/observations/2026-11-28.png",
+      "metrics": {
+        "mae": 2.9466603062618253,
+        "rmse": 13.19882264776789,
+        "valid_pixels": 105466,
+        "unit": "percentage_points"
+      }
     }
   ],
   "data_source": "NOAA JPSS VFM 1-day global composite",
