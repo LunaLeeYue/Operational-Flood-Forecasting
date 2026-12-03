@@ -42,12 +42,26 @@
     {
       "date": "2026-12-01",
       "lead_day": 1,
-      "raster": "validation/umap/runs/20261202T021652753819_0000/forecast-2026-12-01.png"
+      "raster": "validation/umap/runs/20261202T021652753819_0000/forecast-2026-12-01.png",
+      "observation": "validation/umap/observations/2026-12-01.png",
+      "metrics": {
+        "mae": 4.169207746376537,
+        "rmse": 13.497972197896745,
+        "valid_pixels": 141486,
+        "unit": "percentage_points"
+      }
     },
     {
       "date": "2026-12-02",
       "lead_day": 2,
-      "raster": "validation/umap/runs/20261202T021652753819_0000/forecast-2026-12-02.png"
+      "raster": "validation/umap/runs/20261202T021652753819_0000/forecast-2026-12-02.png",
+      "observation": "validation/umap/observations/2026-12-02.png",
+      "metrics": {
+        "mae": 3.5848060563245085,
+        "rmse": 12.54768745939732,
+        "valid_pixels": 86932,
+        "unit": "percentage_points"
+      }
     },
     {
       "date": "2026-12-03",

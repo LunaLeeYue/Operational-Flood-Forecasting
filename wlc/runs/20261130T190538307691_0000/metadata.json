@@ -56,12 +56,26 @@
     {
       "date": "2026-12-01",
       "lead_day": 2,
-      "raster": "validation/wlc/runs/20261130T190538307691_0000/forecast-2026-12-01.png"
+      "raster": "validation/wlc/runs/20261130T190538307691_0000/forecast-2026-12-01.png",
+      "observation": "validation/wlc/observations/2026-12-01.png",
+      "metrics": {
+        "mae": 5.208394423657553,
+        "rmse": 15.21991778200322,
+        "valid_pixels": 111406,
+        "unit": "percentage_points"
+      }
     },
     {
       "date": "2026-12-02",
       "lead_day": 3,
-      "raster": "validation/wlc/runs/20261130T190538307691_0000/forecast-2026-12-02.png"
+      "raster": "validation/wlc/runs/20261130T190538307691_0000/forecast-2026-12-02.png",
+      "observation": "validation/wlc/observations/2026-12-02.png",
+      "metrics": {
+        "mae": 6.728451110173042,
+        "rmse": 20.857019533552833,
+        "valid_pixels": 38293,
+        "unit": "percentage_points"
+      }
     }
   ],
   "data_source": "NOAA JPSS VFM 1-day global composite",
