@@ -1487,6 +1487,20 @@
       "metadata": "validation/wlc/runs/20261203T070917940210_0000/metadata.json",
       "provenance": "operational_archive",
       "generated_at": "2026-12-03T07:09:17.940210+00:00"
+    },
+    {
+      "region_id": "umap",
+      "date": "2026-12-04",
+      "metadata": "validation/umap/runs/20261204T144715344432_0000/metadata.json",
+      "provenance": "operational_archive",
+      "generated_at": "2026-12-04T14:47:15.344432+00:00"
+    },
+    {
+      "region_id": "wlc",
+      "date": "2026-12-04",
+      "metadata": "validation/wlc/runs/20261204T144739495739_0000/metadata.json",
+      "provenance": "operational_archive",
+      "generated_at": "2026-12-04T14:47:39.495739+00:00"
     }
   ],
   "targets": [
@@ -4273,6 +4287,28 @@
       }
     },
     {
+      "region_id": "umap",
+      "date": "2026-12-03",
+      "leads": {
+        "3": {
+          "region_id": "umap",
+          "date": "2026-12-03",
+          "metadata": "validation/umap/runs/20261202T021652753819_0000/metadata.json",
+          "provenance": "operational_archive",
+          "generated_at": "2026-12-02T02:16:52.753819+00:00",
+          "lead_day": 3
+        },
+        "1": {
+          "region_id": "umap",
+          "date": "2026-12-03",
+          "metadata": "validation/umap/runs/20261203T070857217642_0000/metadata.json",
+          "provenance": "operational_archive",
+          "generated_at": "2026-12-03T07:08:57.217642+00:00",
+          "lead_day": 1
+        }
+      }
+    },
+    {
       "region_id": "wlc",
       "date": "2026-09-01",
       "leads": {
@@ -7051,6 +7087,28 @@
           "provenance": "operational_archive",
           "generated_at": "2026-12-02T02:17:19.684433+00:00",
           "lead_day": 2
+        }
+      }
+    },
+    {
+      "region_id": "wlc",
+      "date": "2026-12-03",
+      "leads": {
+        "3": {
+          "region_id": "wlc",
+          "date": "2026-12-03",
+          "metadata": "validation/wlc/runs/20261202T021719684433_0000/metadata.json",
+          "provenance": "operational_archive",
+          "generated_at": "2026-12-02T02:17:19.684433+00:00",
+          "lead_day": 3
+        },
+        "1": {
+          "region_id": "wlc",
+          "date": "2026-12-03",
+          "metadata": "validation/wlc/runs/20261203T070917940210_0000/metadata.json",
+          "provenance": "operational_archive",
+          "generated_at": "2026-12-03T07:09:17.940210+00:00",
+          "lead_day": 1
         }
       }
     }
