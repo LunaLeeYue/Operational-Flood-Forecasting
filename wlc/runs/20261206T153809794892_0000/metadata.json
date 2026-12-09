@@ -68,7 +68,14 @@
     {
       "date": "2026-12-08",
       "lead_day": 3,
-      "raster": "validation/wlc/runs/20261206T153809794892_0000/forecast-2026-12-08.png"
+      "raster": "validation/wlc/runs/20261206T153809794892_0000/forecast-2026-12-08.png",
+      "observation": "validation/wlc/observations/2026-12-08.png",
+      "metrics": {
+        "mae": 7.10242475225009,
+        "rmse": 20.686159313467435,
+        "valid_pixels": 88198,
+        "unit": "percentage_points"
+      }
     }
   ],
   "data_source": "NOAA JPSS VFM 1-day global composite",
