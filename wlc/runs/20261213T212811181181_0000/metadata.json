@@ -44,7 +44,14 @@
     {
       "date": "2026-12-13",
       "lead_day": 1,
-      "raster": "validation/wlc/runs/20261213T212811181181_0000/forecast-2026-12-13.png"
+      "raster": "validation/wlc/runs/20261213T212811181181_0000/forecast-2026-12-13.png",
+      "observation": "validation/wlc/observations/2026-12-13.png",
+      "metrics": {
+        "mae": 13.567937330625085,
+        "rmse": 28.366819116472815,
+        "valid_pixels": 749,
+        "unit": "percentage_points"
+      }
     },
     {
       "date": "2026-12-14",
