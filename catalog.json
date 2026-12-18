@@ -1683,6 +1683,20 @@
       "metadata": "validation/wlc/runs/20261217T125803870279_0000/metadata.json",
       "provenance": "operational_archive",
       "generated_at": "2026-12-17T12:58:03.870279+00:00"
+    },
+    {
+      "region_id": "umap",
+      "date": "2026-12-18",
+      "metadata": "validation/umap/runs/20261218T123913535191_0000/metadata.json",
+      "provenance": "operational_archive",
+      "generated_at": "2026-12-18T12:39:13.535191+00:00"
+    },
+    {
+      "region_id": "wlc",
+      "date": "2026-12-18",
+      "metadata": "validation/wlc/runs/20261218T123942204824_0000/metadata.json",
+      "provenance": "operational_archive",
+      "generated_at": "2026-12-18T12:39:42.204824+00:00"
     }
   ],
   "targets": [
@@ -4873,6 +4887,36 @@
       }
     },
     {
+      "region_id": "umap",
+      "date": "2026-12-17",
+      "leads": {
+        "3": {
+          "region_id": "umap",
+          "date": "2026-12-17",
+          "metadata": "validation/umap/runs/20261216T021657270329_0000/metadata.json",
+          "provenance": "operational_archive",
+          "generated_at": "2026-12-16T02:16:57.270329+00:00",
+          "lead_day": 3
+        },
+        "2": {
+          "region_id": "umap",
+          "date": "2026-12-17",
+          "metadata": "validation/umap/runs/20261216T171032843315_0000/metadata.json",
+          "provenance": "operational_archive",
+          "generated_at": "2026-12-16T17:10:32.843315+00:00",
+          "lead_day": 2
+        },
+        "1": {
+          "region_id": "umap",
+          "date": "2026-12-17",
+          "metadata": "validation/umap/runs/20261217T125747449878_0000/metadata.json",
+          "provenance": "operational_archive",
+          "generated_at": "2026-12-17T12:57:47.449878+00:00",
+          "lead_day": 1
+        }
+      }
+    },
+    {
       "region_id": "wlc",
       "date": "2026-09-01",
       "leads": {
@@ -8054,6 +8098,36 @@
           "metadata": "validation/wlc/runs/20261216T171058981688_0000/metadata.json",
           "provenance": "operational_archive",
           "generated_at": "2026-12-16T17:10:58.981688+00:00",
+          "lead_day": 1
+        }
+      }
+    },
+    {
+      "region_id": "wlc",
+      "date": "2026-12-17",
+      "leads": {
+        "3": {
+          "region_id": "wlc",
+          "date": "2026-12-17",
+          "metadata": "validation/wlc/runs/20261216T021713830889_0000/metadata.json",
+          "provenance": "operational_archive",
+          "generated_at": "2026-12-16T02:17:13.830889+00:00",
+          "lead_day": 3
+        },
+        "2": {
+          "region_id": "wlc",
+          "date": "2026-12-17",
+          "metadata": "validation/wlc/runs/20261216T171058981688_0000/metadata.json",
+          "provenance": "operational_archive",
+          "generated_at": "2026-12-16T17:10:58.981688+00:00",
+          "lead_day": 2
+        },
+        "1": {
+          "region_id": "wlc",
+          "date": "2026-12-17",
+          "metadata": "validation/wlc/runs/20261217T125803870279_0000/metadata.json",
+          "provenance": "operational_archive",
+          "generated_at": "2026-12-17T12:58:03.870279+00:00",
           "lead_day": 1
         }
       }
