@@ -54,7 +54,14 @@
     {
       "date": "2026-12-25",
       "lead_day": 2,
-      "raster": "validation/umap/runs/20261224T134722275627_0000/forecast-2026-12-25.png"
+      "raster": "validation/umap/runs/20261224T134722275627_0000/forecast-2026-12-25.png",
+      "observation": "validation/umap/observations/2026-12-25.png",
+      "metrics": {
+        "mae": 5.066496542519565,
+        "rmse": 15.154166286214405,
+        "valid_pixels": 141524,
+        "unit": "percentage_points"
+      }
     },
     {
       "date": "2026-12-26",
