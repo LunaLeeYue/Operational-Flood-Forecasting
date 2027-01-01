@@ -1,0 +1,66 @@
+{
+  "status": "success",
+  "region_id": "wlc",
+  "region_name": "Western Louisiana Coast (WLC)",
+  "generated_at": "2027-01-01T14:55:51.182075+00:00",
+  "latest_observation_date": "2026-12-31",
+  "input_dates": [
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+  ],
+  "input_assets": [],
+  "prediction_dates": [
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03"
+  ],
+  "bounds": [
+    [
+      29.52757693291354,
+      -93.74932122407454
+    ],
+    [
+      30.876377025936222,
+      -91.93855709919158
+    ]
+  ],
+  "center": [
+    30.2,
+    -92.85
+  ],
+  "zoom": 8,
+  "model": {
+    "history_days": 9,
+    "forecast_days": 3
+  },
+  "assets": [
+    {
+      "date": "2027-01-01",
+      "lead_day": 1,
+      "raster": "validation/wlc/runs/20270101T145551182075_0000/forecast-2027-01-01.png"
+    },
+    {
+      "date": "2027-01-02",
+      "lead_day": 2,
+      "raster": "validation/wlc/runs/20270101T145551182075_0000/forecast-2027-01-02.png"
+    },
+    {
+      "date": "2027-01-03",
+      "lead_day": 3,
+      "raster": "validation/wlc/runs/20270101T145551182075_0000/forecast-2027-01-03.png"
+    }
+  ],
+  "data_source": "NOAA JPSS VFM 1-day global composite",
+  "disclaimer": "Near-real-time research forecast; not for emergency decisions.",
+  "provenance": "operational_archive",
+  "issue_date": "2027-01-01",
+  "model_sha256": "51789829cfe1b4873f1b06d52585648b2336c019760c61f72492d98474a45aea",
+  "workflow_run_id": "53154740169"
+}
