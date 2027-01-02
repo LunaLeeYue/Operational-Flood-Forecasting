@@ -42,7 +42,14 @@
     {
       "date": "2027-01-01",
       "lead_day": 1,
-      "raster": "validation/umap/runs/20270101T145522646632_0000/forecast-2027-01-01.png"
+      "raster": "validation/umap/runs/20270101T145522646632_0000/forecast-2027-01-01.png",
+      "observation": "validation/umap/observations/2027-01-01.png",
+      "metrics": {
+        "mae": 1.8394716759063952,
+        "rmse": 9.437034091407872,
+        "valid_pixels": 7160,
+        "unit": "percentage_points"
+      }
     },
     {
       "date": "2027-01-02",
